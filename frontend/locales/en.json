@@ -1,0 +1,48 @@
+{
+  "app": {
+    "title": "Canary Islands Events",
+    "description": "Discover events across the Canary Islands"
+  },
+  "filters": {
+    "island": "Island",
+    "eventType": "Event Type",
+    "dateRange": "Date Range",
+    "language": "Language",
+    "allIslands": "All Islands",
+    "allTypes": "All Types"
+  },
+  "events": {
+    "title": "Events",
+    "noEvents": "No events found",
+    "loading": "Loading events...",
+    "viewDetails": "View Details",
+    "buyTickets": "Buy Tickets",
+    "parking": "Parking Available",
+    "venue": "Venue",
+    "location": "Location",
+    "dates": "Dates"
+  },
+  "views": {
+    "calendar": "Calendar",
+    "list": "List"
+  },
+  "islands": {
+    "granCanaria": "Gran Canaria",
+    "tenerife": "Tenerife",
+    "lanzarote": "Lanzarote",
+    "fuerteventura": "Fuerteventura",
+    "laPalma": "La Palma",
+    "laGomera": "La Gomera",
+    "elHierro": "El Hierro"
+  },
+  "eventTypes": {
+    "concert": "Concert",
+    "exhibition": "Exhibition",
+    "festival": "Festival",
+    "clubNight": "Club Night",
+    "theater": "Theater",
+    "sports": "Sports",
+    "other": "Other"
+  }
+}
+

@@ -1,0 +1,62 @@
+{
+  "app": {
+    "title": "Eventos Islas Canarias",
+    "description": "Descubre eventos en las Islas Canarias"
+  },
+  "filters": {
+    "island": "Isla",
+    "eventType": "Tipo de Evento",
+    "price": "Precio",
+    "dateRange": "Rango de Fechas",
+    "date": "Fecha",
+    "to": "Hasta",
+    "language": "Idioma",
+    "allIslands": "Todas las Islas",
+    "allTypes": "Todos los Tipos",
+    "clear": "Limpiar Todo",
+    "priceRanges": {
+      "all": "Todos",
+      "free": "GRATIS"
+    }
+  },
+  "events": {
+    "title": "Eventos",
+    "event": "evento",
+    "events": "eventos",
+    "noEvents": "No se encontraron eventos",
+    "noEventsDescription": "Intenta ajustar tus filtros para ver más eventos",
+    "loading": "Cargando eventos...",
+    "viewDetails": "Ver Detalles",
+    "buyTickets": "Comprar Entradas",
+    "parking": "Aparcamiento Disponible",
+    "venue": "Lugar",
+    "location": "Ubicación",
+    "dates": "Fechas"
+  },
+  "views": {
+    "calendar": "Calendario",
+    "list": "Lista"
+  },
+  "islands": {
+    "granCanaria": "Gran Canaria",
+    "tenerife": "Tenerife",
+    "lanzarote": "Lanzarote",
+    "fuerteventura": "Fuerteventura",
+    "laPalma": "La Palma",
+    "laGomera": "La Gomera",
+    "elHierro": "El Hierro"
+  },
+  "eventTypes": {
+    "concert": "Concierto",
+    "exhibition": "Exposición",
+    "festival": "Festival",
+    "clubNight": "Noche de Club",
+    "theater": "Teatro",
+    "sports": "Deportes",
+    "other": "Otro"
+  },
+  "common": {
+    "close": "Cerrar"
+  }
+}
+
